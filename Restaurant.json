@@ -1,0 +1,92 @@
+[
+  {
+    "info": {
+      "id": "686202",
+      "name": "Chinese Wok",
+      "cloudinaryImageId": "e0839ff574213e6f35b3899ebf1fc597",
+      "locality": "Raj Nagar",
+      "areaName": "VVIP Style Mall",
+      "costForTwo": "₹250 for two",
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Tibetan",
+        "Desserts"
+      ],
+      "avgRating": 4.9,
+      "parentId": "61955",
+      "avgRatingString": "4.1",
+      "totalRatingsString": "100+",
+      "nextCloseTime": "2024-02-04 02:00:00",
+      "opened": true
+    }
+  },
+  {
+    "info": {
+      "id": "342832",
+      "name": "Wendy's Burgers",
+      "cloudinaryImageId": "f1aa621021a2826088089b89842d4e7c",
+      "locality": "Block B",
+      "areaName": "Rajendra Nagar",
+      "costForTwo": "₹200 for two",
+      "cuisines": [
+        "Burgers",
+        "American",
+        "Fast Food",
+        "Snacks",
+        "Beverages"
+      ],
+      "avgRating": 4.3,
+      "parentId": "972",
+      "avgRatingString": "4.3",
+      "totalRatingsString": "1K+",
+      "nextCloseTime": "2024-02-04 02:00:00",
+      "opened": true
+    }
+  },
+  {
+    "info": {
+      "id": "622172",
+      "name": "MOJO Pizza - 2X Toppings",
+      "cloudinaryImageId": "59b64f9bb67234987652437f21d379c2",
+      "locality": "Rajinder Nagar",
+      "areaName": "Sahibabad",
+      "costForTwo": "₹250 for two",
+      "cuisines": [
+        "Pizzas",
+        "Italian",
+        "Fast Food",
+        "Desserts"
+      ],
+      "avgRating": 4.4,
+      "parentId": "11329",
+      "avgRatingString": "4.4",
+      "totalRatingsString": "100+",
+      "nextCloseTime": "2024-02-04 02:00:00",
+      "opened": true
+    }
+  },
+  {
+    "info": {
+      "id": "666275",
+      "name": "The Yellow Bowl",
+      "cloudinaryImageId": "52e3d49baba4ead848ee71a3cd5ffceb",
+      "locality": "Rajendra Nagar",
+      "areaName": "Kaushambi",
+      "costForTwo": "₹300 for two",
+      "cuisines": [
+        "Chinese",
+        "Pan-Asian",
+        "Snacks",
+        "Beverages"
+      ],
+      "avgRating": 4.2,
+      "veg": true,
+      "parentId": "15736",
+      "avgRatingString": "4.2",
+      "totalRatingsString": "500+",
+      "nextCloseTime": "2024-02-04 02:00:00",
+      "opened": true
+    }
+  }
+]
